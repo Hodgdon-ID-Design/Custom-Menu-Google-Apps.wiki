@@ -57,7 +57,7 @@
 **`'myFunction'`**: This is the name of the function that will be executed when the menu item is selected. In this case, it refers to the myFunction() function.
 **`.addToUi();`**: This line adds the custom menu and its associated item(s) to the Google Sheets document's user interface, making it visible and accessible to users.
 
-## Steps
+### Steps
 
 In the **`onOpen`** function, **`ui.createMenu`** is used to create the custom menu with the name "Custom Menu". The **`addItem`** method is used to add a specific menu item, which displays the text "Custom Menu Item" and triggers the **`myFunction`** when selected.
 
